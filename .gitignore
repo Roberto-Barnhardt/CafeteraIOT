@@ -1,0 +1,6 @@
+secrets.h
+flows_cred.json
+.config.*.json
+*.bak
+.DS_Store
+Thumbs.db

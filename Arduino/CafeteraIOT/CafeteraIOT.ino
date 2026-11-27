@@ -21,8 +21,9 @@ StaticJsonDocument<64> fota_s_json;
 //Librerías
 #include <WiFi.h>
 //Variables
-String ssid = "REDACTED";
-String password = "REDACTED";
+#include "secrets.h"  // WIFI_SSID y WIFI_PASSWORD (ver secrets.h.example)
+String ssid = WIFI_SSID;
+String password = WIFI_PASSWORD;
 WiFiClient wifi_client;
 //Funciones
 void conectar_wifi(){
